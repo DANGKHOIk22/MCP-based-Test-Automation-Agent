@@ -1,0 +1,14 @@
+venv/
+backend/venv/
+.vscode/
+frontend_ts/node_modules
+frontend_ts/dist-electron/
+frontend_ts/e2e/
+frontend_js/
+.env
+backend/database/test_api
+backend/test.py
+**/__pycache__/
+frontend_ts/dist/
+frontend_ts/release/
+frontend_ts/dist-electron/
